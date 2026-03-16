@@ -98,7 +98,7 @@
 * Performed **data preprocessing, cleaning, and feature analysis** using Pandas and NumPy
 * Visualized insights and patterns using **Matplotlib**
 
-🔗 https://github.com/revatidesai1224/SleepDisorderDetection
+🔗 https://github.com/revatidesai1224/Sleep-Disorder-Detection-System
 
 ---
 
