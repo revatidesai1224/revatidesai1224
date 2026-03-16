@@ -3,7 +3,7 @@
 ### 🚀 Java Full Stack Developer | Java | React | Python
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer;Spring+Boot+Backend+Developer;React+Web+Developer;Building+Scalable+Web+Applications"/>
+<img src="https://readme-typing-svg.herokuapp.com?color=00F7FF&center=true&vCenter=true&width=600&lines=Java+Full+Stack+Developer;+Python+Developer;React+Web+Developer;Building+Scalable+Web+Applications"/>
 </p>
 
 ---
